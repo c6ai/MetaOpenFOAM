@@ -1,5 +1,5 @@
 # requirements.txt ── Python‑only 依赖（不含本地包）
-langchain==0.3.23
+langchain==0.3.30
 langchain_community==0.3.21
 langchain_huggingface
 langchain_deepseek==0.1.3
